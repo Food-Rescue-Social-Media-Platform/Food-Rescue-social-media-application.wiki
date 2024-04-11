@@ -125,4 +125,4 @@ The platform will be adapted to the target audience (18-60 years old) and will b
 | 4 | User| User harassment or bullying | 2 | 3 | Strict community guidelines enforcement and user moderation |
 | 5 | Financial | Decreased advertising revenue | 2 | 2 | Diversification of revenue streams and targeted advertising strategies |
 | 6 | Operational | Inaccurate or misleading food listings | 2 | 2 | User verification processes and content moderation mechanisms |
-| 7 | System Compatibility | Incompatibility with Browsers or Devices | 2 | 2 | Implement responsive design for optimal user experience |
+| 7 | System Compatibility | Incompatibility with Browsers or Devices | 3 | 2 | Implement responsive design for optimal user experience |
