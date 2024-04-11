@@ -120,9 +120,9 @@ The platform will be adapted to the target audience (18 and above) and will be d
 | # | Risk Type | Risk | Severity (1-3) | Probability (1-3) | Response / Prevention program |
 |---|-----------|------|----------------|--------------------|------------------------------|
 | 1 | Technical | Platform outage | 3 | 2 | Regular system maintenance and redundancy planning |
-| 2 | Technical | Database failure or data loss | 3 | 2 | Regular database backups and disaster recovery protocols |
-| 3 | Security| Data breach | 3 | 2 | Implementation of robust data encryption and user authentication measures |
-| 4 | User| User harassment or bullying | 2 | 3 | Strict community guidelines enforcement and user moderation |
+| 2 | Technical | Database failure or data loss | 3 | 2 | Firebase creates replications within multiple zones for databases in our region |
+| 3 | Security | Data breach | 3 | 2 | Firebase services encrypt data in transit using HTTPS and logically isolate customer data. |
+| 4 | User | User harassment or bullying | 2 | 3 | Strict community guidelines enforcement and user moderation |
 | 5 | Financial | Decreased advertising revenue | 2 | 2 | Diversification of revenue streams and targeted advertising strategies |
-| 6 | Operational | Inaccurate or misleading food listings | 2 | 2 | User verification processes and content moderation mechanisms |
+| 6 | Operational | Inaccurate or misleading food listings | 2 | 2 | User verification processes, content moderation mechanisms, and adding report on posts option |
 | 7 | System Compatibility | Incompatibility with Browsers or Devices | 3 | 2 | Implement responsive design for optimal user experience |
