@@ -30,7 +30,7 @@ The platform will be adapted to the target audience (18-60 years old), and will 
 1. The website is available 24/7.
 1. The site supports three languages which are Arabic/Hebrew/English.
 1. The site supports dark mode.
-1. The site is intended for ages 18 to 65.
+1. The site is intended for ages 18 and above.
 
 ## System Design Specifications (SDS)
 ### [Food-Rescue-social-platform-Project-UML.pdf](https://github.com/mohammadBelbesi/Food-Rescue-social-media-application/files/14394604/Food-Rescue-social-platform-Project-UML.pdf)
