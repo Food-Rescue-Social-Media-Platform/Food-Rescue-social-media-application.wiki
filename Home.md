@@ -9,7 +9,7 @@ Our project deals with saving food in Israel and is intended to reduce as much a
 The platform that will be built will be a social network dedicated only to saving food, it will be possible to publish posts 
 with a picture and description of food and the possibility to share location and contact information, and those who want to take the food can contact the publisher of the post or go to the location that was published in it. The system will 
 encourage the people who deliver food in the form of tags or in the form of a rating and month/year excellence.
-The platform will be adapted to the target audience (18-60 years old) and will be designed and characterized for them.
+The platform will be adapted to the target audience (18 and above) and will be designed and characterized for them.
 ## Requirements 
 
 ### Functional requirements
